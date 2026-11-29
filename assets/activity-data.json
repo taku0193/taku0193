@@ -3,20 +3,20 @@
   "username": "taku0193",
   "source": "https://api.github.com/graphql",
   "calendar_timezone": "UTC",
-  "updated_at": "2026-11-29T08:39:31Z",
+  "updated_at": "2026-11-29T08:44:31Z",
   "period_start": "2025-11-29",
   "period_end": "2026-11-29",
   "today_date": "2026-11-29",
-  "today_contributions": 0,
-  "year_contributions": 585,
-  "last_7_days": 30,
-  "active_days": 56,
-  "longest_streak": 13,
+  "today_contributions": 2,
+  "year_contributions": 587,
+  "last_7_days": 32,
+  "active_days": 57,
+  "longest_streak": 14,
   "mix": [
     {
       "key": "commits",
       "label": "Commits",
-      "count": 364
+      "count": 366
     },
     {
       "key": "pull_requests",
@@ -409,6 +409,6 @@
     "2026-11-26": 4,
     "2026-11-27": 6,
     "2026-11-28": 7,
-    "2026-11-29": 0
+    "2026-11-29": 2
   }
 }
