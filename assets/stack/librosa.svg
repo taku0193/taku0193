@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" role="img">
+  <title>librosa</title>
+  <rect x="4" y="4" width="48" height="48" fill="#0d3944"/>
+  <rect width="48" height="48" fill="#176477"/>
+  <svg x="10" y="10" width="28" height="28" viewBox="0 0 24 24" color="#bef5f0">
+    <path d="M2 12h2m2 5V7m3 12V5m3 16V3m3 14V7m3 9V8m3 4h1" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  </svg>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" role="img">
+  <title>vLLM</title>
+  <!-- Simple Icons (vllm); source blob de7e85a2b74ee24d3f5d012282d25ec3eb7528fa. -->
+  <rect x="4" y="4" width="48" height="48" fill="#173365"/>
+  <rect width="48" height="48" fill="#2959b1"/>
+  <svg x="10" y="10" width="28" height="28" viewBox="0 0 24 24" color="#fff3a2">
+    <path d="m23.6 0-8.721 4.59L9.829 24h7.41zM9.83 24V5.142H.4Z" fill="currentColor"/>
+  </svg>
+</svg>

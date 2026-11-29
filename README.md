@@ -42,20 +42,67 @@ I build apps that connect body movement, music, and heart-rate data.
 ![VS Code](./assets/stack/vscode.svg "VS Code")
 <a href="https://www.onorca.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mini-orca-dark.png"><img src="./assets/mini-orca-light.png" width="52" height="52" alt="Orca" title="Orca"></picture></a>
 
-<details>
-  <summary>More tools</summary>
+### AI Assistants
 
-- <img src="./assets/tool-icons/assistants.svg" width="20" height="20" alt=""> **AI Assistants** — Claude · ChatGPT · Cursor
-- <img src="./assets/tool-icons/inference.svg" width="20" height="20" alt=""> **LLM Inference** — TensorRT-LLM · vLLM · Ollama
-- <img src="./assets/tool-icons/signals.svg" width="20" height="20" alt=""> **Vision, Audio & Data** — Ultralytics YOLO · Transformers · MusicGen · librosa · NumPy
-- <img src="./assets/tool-icons/browser.svg" width="20" height="20" alt=""> **Web Development** — JavaScript · HTML5 · CSS · React · Next.js · Vite · Node.js
-- <img src="./assets/tool-icons/database.svg" width="20" height="20" alt=""> **Databases & Cloud** — SQLite · PostgreSQL · Google Cloud
-- <img src="./assets/tool-icons/testing.svg" width="20" height="20" alt=""> **Testing** — Vitest · Playwright · pytest
-- <img src="./assets/tool-icons/terminal.svg" width="20" height="20" alt=""> **Development Environment** — Docker · Git · GitHub Actions · Linux · macOS
-- <img src="./assets/tool-icons/notebook.svg" width="20" height="20" alt=""> **Research & Writing** — MATLAB · LaTeX · Overleaf · Notion · Obsidian
-- <img src="./assets/tool-icons/cube.svg" width="20" height="20" alt=""> **3D Graphics** — Blender
+![Claude](./assets/stack/claude.svg "Claude")
+![ChatGPT](./assets/stack/chatgpt.svg "ChatGPT")
+![Cursor](./assets/stack/cursor.svg "Cursor")
 
-</details>
+### LLM Inference
+
+![TensorRT-LLM](./assets/stack/tensorrt-llm.svg "TensorRT-LLM")
+![vLLM](./assets/stack/vllm.svg "vLLM")
+![Ollama](./assets/stack/ollama.svg "Ollama")
+
+### Vision, Audio & Data
+
+![Ultralytics YOLO](./assets/stack/ultralytics-yolo.svg "Ultralytics YOLO")
+![Transformers](./assets/stack/transformers.svg "Transformers")
+![MusicGen](./assets/stack/musicgen.svg "MusicGen")
+![librosa](./assets/stack/librosa.svg "librosa")
+![NumPy](./assets/stack/numpy.svg "NumPy")
+
+### Web Development
+
+![JavaScript](./assets/stack/javascript.svg "JavaScript")
+![HTML5](./assets/stack/html5.svg "HTML5")
+![CSS](./assets/stack/css.svg "CSS")
+![React](./assets/stack/react.svg "React")
+![Next.js](./assets/stack/nextjs.svg "Next.js")
+![Vite](./assets/stack/vite.svg "Vite")
+![Node.js](./assets/stack/nodejs.svg "Node.js")
+
+### Databases & Cloud
+
+![SQLite](./assets/stack/sqlite.svg "SQLite")
+![PostgreSQL](./assets/stack/postgresql.svg "PostgreSQL")
+![Google Cloud](./assets/stack/google-cloud.svg "Google Cloud")
+
+### Testing
+
+![Vitest](./assets/stack/vitest.svg "Vitest")
+![Playwright](./assets/stack/playwright.svg "Playwright")
+![pytest](./assets/stack/pytest.svg "pytest")
+
+### Development Environment
+
+![Docker](./assets/stack/docker.svg "Docker")
+![Git](./assets/stack/git.svg "Git")
+![GitHub Actions](./assets/stack/github-actions.svg "GitHub Actions")
+![Linux](./assets/stack/linux.svg "Linux")
+![macOS](./assets/stack/macos.svg "macOS")
+
+### Research & Writing
+
+![MATLAB](./assets/stack/matlab.svg "MATLAB")
+![LaTeX](./assets/stack/latex.svg "LaTeX")
+![Overleaf](./assets/stack/overleaf.svg "Overleaf")
+![Notion](./assets/stack/notion.svg "Notion")
+![Obsidian](./assets/stack/obsidian.svg "Obsidian")
+
+### 3D Graphics
+
+![Blender](./assets/stack/blender.svg "Blender")
 
 ## Activity Summary
 
