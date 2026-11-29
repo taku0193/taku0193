@@ -15,82 +15,62 @@ I build apps that connect body movement, music, and heart-rate data.
 
 ## Tech Stack
 
-### Languages
+### Languages, Web & Apps
 
 ![Python](./assets/stack/python.svg "Python")
 ![TypeScript](./assets/stack/typescript.svg "TypeScript")
 ![Swift](./assets/stack/swift.svg "Swift")
-
-### Web / macOS Development
-
+![JavaScript](./assets/stack/javascript.svg "JavaScript")
+![HTML5](./assets/stack/html5.svg "HTML5")
+![CSS](./assets/stack/css.svg "CSS")
 ![Vue.js](./assets/stack/vue.svg "Vue.js")
 ![FastAPI](./assets/stack/fastapi.svg "FastAPI")
+![React](./assets/stack/react.svg "React")
+![Next.js](./assets/stack/nextjs.svg "Next.js")
+![Vite](./assets/stack/vite.svg "Vite")
+![Node.js](./assets/stack/nodejs.svg "Node.js")
 ![SwiftUI](./assets/stack/swiftui.svg "SwiftUI")
 ![CoreBluetooth](./assets/stack/corebluetooth.svg "CoreBluetooth")
 
-### Computer Vision / Games
+### Vision, Audio & Games
 
 ![MediaPipe](./assets/stack/mediapipe.svg "MediaPipe")
 ![OpenCV](./assets/stack/opencv.svg "OpenCV")
 ![PyTorch](./assets/stack/pytorch.svg "PyTorch")
+![Ultralytics YOLO](./assets/stack/ultralytics-yolo.svg "Ultralytics YOLO")
+![MusicGen](./assets/stack/musicgen.svg "MusicGen")
+![librosa](./assets/stack/librosa.svg "librosa")
+![NumPy](./assets/stack/numpy.svg "NumPy")
 ![Unity](./assets/stack/unity.svg "Unity")
+![Blender](./assets/stack/blender.svg "Blender")
 
-### AI Tools / Editors
+### AI & Editors
 
 ![Codex](./assets/stack/codex.svg "Codex")
 ![Claude Code](./assets/stack/claude-code.svg "Claude Code")
 ![VS Code](./assets/stack/vscode.svg "VS Code")
 <a href="https://www.onorca.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mini-orca-dark.png"><img src="./assets/mini-orca-light.png" width="52" height="52" alt="Orca" title="Orca"></picture></a>
-
-### AI Assistants
-
 ![Claude](./assets/stack/claude.svg "Claude")
 ![ChatGPT](./assets/stack/chatgpt.svg "ChatGPT")
 ![Cursor](./assets/stack/cursor.svg "Cursor")
-
-### LLM Inference
-
+![Transformers](./assets/stack/transformers.svg "Transformers")
 ![TensorRT-LLM](./assets/stack/tensorrt-llm.svg "TensorRT-LLM")
 ![vLLM](./assets/stack/vllm.svg "vLLM")
 ![Ollama](./assets/stack/ollama.svg "Ollama")
 
-### Vision, Audio & Data
-
-![Ultralytics YOLO](./assets/stack/ultralytics-yolo.svg "Ultralytics YOLO")
-![Transformers](./assets/stack/transformers.svg "Transformers")
-![MusicGen](./assets/stack/musicgen.svg "MusicGen")
-![librosa](./assets/stack/librosa.svg "librosa")
-![NumPy](./assets/stack/numpy.svg "NumPy")
-
-### Web Development
-
-![JavaScript](./assets/stack/javascript.svg "JavaScript")
-![HTML5](./assets/stack/html5.svg "HTML5")
-![CSS](./assets/stack/css.svg "CSS")
-![React](./assets/stack/react.svg "React")
-![Next.js](./assets/stack/nextjs.svg "Next.js")
-![Vite](./assets/stack/vite.svg "Vite")
-![Node.js](./assets/stack/nodejs.svg "Node.js")
-
-### Databases & Cloud
-
-![SQLite](./assets/stack/sqlite.svg "SQLite")
-![PostgreSQL](./assets/stack/postgresql.svg "PostgreSQL")
-![Google Cloud](./assets/stack/google-cloud.svg "Google Cloud")
-
-### Testing
-
-![Vitest](./assets/stack/vitest.svg "Vitest")
-![Playwright](./assets/stack/playwright.svg "Playwright")
-![pytest](./assets/stack/pytest.svg "pytest")
-
-### Development Environment
+### Development & Infrastructure
 
 ![Docker](./assets/stack/docker.svg "Docker")
 ![Git](./assets/stack/git.svg "Git")
 ![GitHub Actions](./assets/stack/github-actions.svg "GitHub Actions")
 ![Linux](./assets/stack/linux.svg "Linux")
 ![macOS](./assets/stack/macos.svg "macOS")
+![SQLite](./assets/stack/sqlite.svg "SQLite")
+![PostgreSQL](./assets/stack/postgresql.svg "PostgreSQL")
+![Google Cloud](./assets/stack/google-cloud.svg "Google Cloud")
+![Vitest](./assets/stack/vitest.svg "Vitest")
+![Playwright](./assets/stack/playwright.svg "Playwright")
+![pytest](./assets/stack/pytest.svg "pytest")
 
 ### Research & Writing
 
@@ -99,10 +79,6 @@ I build apps that connect body movement, music, and heart-rate data.
 ![Overleaf](./assets/stack/overleaf.svg "Overleaf")
 ![Notion](./assets/stack/notion.svg "Notion")
 ![Obsidian](./assets/stack/obsidian.svg "Obsidian")
-
-### 3D Graphics
-
-![Blender](./assets/stack/blender.svg "Blender")
 
 ## Activity Summary
 
