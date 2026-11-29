@@ -1,4 +1,9 @@
-<img src="./assets/motion-rhythm-code.svg" width="100%" alt="taku0193 — Motion. Rhythm. Code. A baseball batter swings under floodlights, with lime pose-tracking markers tracing the movement.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-light-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="taku0193 — Motion. Rhythm. Code. At a night ballpark, the view cuts from the catcher to a wide shot as the batter hits a home run, then zooms in to track the celebration jump. The floodlights brighten with today’s GitHub contributions.">
+</picture>
 
 ## About Me
 
