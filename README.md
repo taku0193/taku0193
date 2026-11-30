@@ -91,7 +91,7 @@ I build apps that connect body movement, music, and heart-rate data.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg">
-  <img src="./assets/pulse-light.svg" width="100%" alt="Today's GitHub contribution count (UTC). The waveform grows taller and moves faster as contributions increase.">
+  <img src="./assets/pulse-light.svg" width="100%" alt="Today's GitHub contribution count (UTC). The signal is on standby at zero. The waveform grows taller and moves faster as contributions increase.">
 </picture>
 
 <picture>

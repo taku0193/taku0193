@@ -129,19 +129,28 @@ def pulse_svg(data, theme):
     amplitude, period = params['amplitude'], params['period_seconds']
     c = THEMES[theme]
     accent, muted, border = c['led'], c['muted'], c['edge']
-    baseline = 113
-    p, q, r, s, t = (baseline - amplitude * .15, baseline + amplitude * .2,
-                      baseline - amplitude, baseline + amplitude * .65, baseline - amplitude * .4)
-    path = f'M0 113H17C22 113 22 {p:.3f} 27 {p:.3f}S32 113 38 113H47L52 {q:.3f}L59 {r:.3f}L66 {s:.3f}L73 113H85Q96 113 100 {t:.3f}Q108 {t:.3f} 115 113H140'
-    cycles = ''.join(f'<path transform="translate({i * 140} 0)" d="{path}"/>' for i in range(6))
+    if count == 0:
+        signal = f'''  <text x="572" y="109" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="2.5" fill="{accent}">STANDBY</text>
+  <path d="M300 126H844" stroke="{accent}" stroke-width="1.2" stroke-opacity=".6" stroke-linecap="round" fill="none"/>'''
+        signal_label = 'No contributions yet'
+        signal_description = 'The signal is on standby.'
+    else:
+        baseline = 113
+        p, q, r, s, t = (baseline - amplitude * .15, baseline + amplitude * .2,
+                          baseline - amplitude, baseline + amplitude * .65, baseline - amplitude * .4)
+        path = f'M0 113H17C22 113 22 {p:.3f} 27 {p:.3f}S32 113 38 113H47L52 {q:.3f}L59 {r:.3f}L66 {s:.3f}L73 113H85Q96 113 100 {t:.3f}Q108 {t:.3f} 115 113H140'
+        cycles = ''.join(f'<path transform="translate({i * 140} 0)" d="{path}"/>' for i in range(6))
+        signal = f'''  <path d="M276 113H868" stroke="{accent}" stroke-opacity=".15" fill="none"/>
+  <g clip-path="url(#pulse-window)" mask="url(#pulse-mask)"><g transform="translate(276 0)"><g class="wave" fill="none" stroke="{accent}" stroke-width="{params['stroke_width']:.3f}" stroke-linecap="round" stroke-linejoin="round">{cycles}</g></g></g>'''
+        signal_label = 'More contributions. Stronger pulse.'
+        signal_description = 'The waveform grows taller and moves faster as contributions increase.'
     formatted = f'{count:,}'
     font_size = min(49, 190 // len(formatted))
     updated = instant(data['updated_at']).astimezone(JST).strftime('%m/%d %H:%M JST')
-    signal_label = 'No contributions yet · calm signal' if count == 0 else 'More contributions. Stronger pulse.'
     animation = 'none' if count == 0 else f'beat {period:.6f}s ease-out infinite'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="pulse-title pulse-desc">
 <title id="pulse-title">{count} contributions today — {data['today_date']} UTC</title>
-<desc id="pulse-desc">The count is from today's GitHub contribution calendar. The waveform grows taller and moves faster as contributions increase. Updated {escape(updated)}.</desc>
+<desc id="pulse-desc">The count is from today's GitHub contribution calendar. {signal_description} Updated {escape(updated)}.</desc>
 <defs>
   <pattern id="pulse-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="{border}" stroke-opacity=".65" stroke-width=".7" fill="none"/></pattern>
   <clipPath id="pulse-window"><rect x="276" y="60" width="592" height="112" rx="5"/></clipPath>
@@ -170,8 +179,7 @@ def pulse_svg(data, theme):
   <text x="120" y="175" text-anchor="middle" font-size="9.5" font-weight="650" letter-spacing=".5" fill="{muted}">CONTRIBUTIONS</text>
   <rect x="276" y="60" width="592" height="112" rx="5" fill="{c['bar']}" stroke="{border}"/>
   <rect x="276" y="60" width="592" height="112" rx="5" fill="url(#pulse-grid)"/>
-  <path d="M276 113H868" stroke="{accent}" stroke-opacity=".15" fill="none"/>
-  <g clip-path="url(#pulse-window)" mask="url(#pulse-mask)"><g transform="translate(276 0)"><g class="wave" fill="none" stroke="{accent}" stroke-width="{params['stroke_width']:.3f}" stroke-linecap="round" stroke-linejoin="round">{cycles}</g></g></g>
+{signal}
   <text x="276" y="198" font-size="11" fill="{muted}">{signal_label}</text>
   <text x="868" y="198" text-anchor="end" font-size="10" fill="{muted}">Updated {updated}</text>
 </g></svg>'''
